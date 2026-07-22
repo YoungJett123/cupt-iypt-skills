@@ -1,0 +1,4 @@
+interface:
+  display_name: "CUPT/IYPT 物理竞赛研究"
+  short_description: "完成机制建模、文献归档、仿真、实验设计与中文 PDF 报告"
+  default_prompt: "使用 $cupt-iypt-physics-research 完整研究这道物理竞赛题，并生成中文 PDF 报告。"
